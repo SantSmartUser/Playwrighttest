@@ -1,0 +1,35 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="51.621357">
+<testsuite name="Frames.spec.js" timestamp="2026-05-20T08:52:36.300Z" hostname="" tests="1" failures="1" skipped="0" time="32.137" errors="0">
+<testcase name="Handle frames" classname="Frames.spec.js" time="32.137">
+<failure message="Frames.spec.js:3:1 Handle frames" type="FAILURE">
+<![CDATA[  Frames.spec.js:3:1 › Handle frames ───────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected: "https://www.tutorialspoint.com/index.htm"
+    Received: "https://www.tutorialspoint.com/selenium/practice/frames.php"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        8 × unexpected value "https://www.tutorialspoint.com/selenium/practice/frames.php"
+
+
+      21 |
+      22 |     // Verify the URL
+    > 23 |     await expect(page).toHaveURL('https://www.tutorialspoint.com/index.htm');   
+         |                        ^
+      24 | });
+        at D:\projects\Playright automation\tests\Frames.spec.js:23:24
+
+    Error Context: ..\test-results\Frames-Handle-frames\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Frames-Handle-frames\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

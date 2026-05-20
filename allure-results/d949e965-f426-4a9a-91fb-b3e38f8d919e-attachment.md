@@ -1,0 +1,122 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - list [ref=e4]:
+      - listitem [ref=e5]:
+        - link "Download This Plugin" [ref=e6] [cursor=pointer]:
+          - /url: https://www.jqueryscript.net/form/Drop-Down-Combo-Tree.html
+      - listitem [ref=e7]:
+        - link "Back To jQueryScript.Net" [ref=e8] [cursor=pointer]:
+          - /url: https://www.jqueryscript.net/
+    - insertion [ref=e10]:
+      - generic [ref=e12]:
+        - generic "These are topics related to the article that might interest you" [ref=e13]: Discover more
+        - link "Web Design & Development" [ref=e14] [cursor=pointer]:
+          - img [ref=e16]
+          - text: Web Design & Development
+        - link "Java (Programming Language)" [ref=e18] [cursor=pointer]:
+          - img [ref=e20]
+          - text: Java (Programming Language)
+        - link "Programming" [ref=e22] [cursor=pointer]:
+          - img [ref=e24]
+          - text: Programming
+        - link "Software" [ref=e26] [cursor=pointer]:
+          - img [ref=e28]
+          - text: Software
+        - link "Scripting Languages" [ref=e30] [cursor=pointer]:
+          - img [ref=e32]
+          - text: Scripting Languages
+        - link "JavaScript Framework Tutorials" [ref=e34] [cursor=pointer]:
+          - img [ref=e36]
+          - text: JavaScript Framework Tutorials
+  - generic [ref=e38]:
+    - heading "ComboTree jQuery Plugin Demos" [level=1] [ref=e39]
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - heading "Multi Selection" [level=3] [ref=e42]
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - textbox "Select" [ref=e45]: choice 3, choice 4, choice 5
+            - button "▼" [ref=e46] [cursor=pointer]
+          - generic [ref=e47]:
+            - textbox "Type to filter" [ref=e48]
+            - list [ref=e49]:
+              - listitem [ref=e50] [cursor=pointer]:
+                - generic [ref=e51]:
+                  - checkbox [ref=e52]
+                  - text: choice 1
+              - listitem [ref=e53] [cursor=pointer]:
+                - generic [ref=e54]: −
+                - generic [ref=e55]:
+                  - checkbox [ref=e56]
+                  - text: choice 2
+                - list [ref=e57]:
+                  - listitem [ref=e58]:
+                    - generic [ref=e59]:
+                      - checkbox [ref=e60]
+                      - text: choice 2 1
+                  - listitem [ref=e61]:
+                    - generic [ref=e62]:
+                      - checkbox [ref=e63]
+                      - text: choice 2 2
+                  - listitem [ref=e64]:
+                    - generic [ref=e65]:
+                      - checkbox [ref=e66]
+                      - text: choice 2 3
+              - listitem [ref=e67] [cursor=pointer]:
+                - generic [ref=e68]:
+                  - checkbox [checked] [ref=e69]
+                  - text: choice 3
+              - listitem [ref=e70] [cursor=pointer]:
+                - generic [ref=e71]:
+                  - checkbox [checked] [ref=e72]
+                  - text: choice 4
+              - listitem [ref=e73] [cursor=pointer]:
+                - generic [ref=e74]:
+                  - checkbox [checked] [ref=e75]
+                  - text: choice 5
+              - listitem [ref=e76] [cursor=pointer]:
+                - generic [ref=e77]: −
+                - generic [ref=e78]:
+                  - checkbox [ref=e79]
+                  - text: choice 6
+                - list [ref=e80]:
+                  - listitem [ref=e81]:
+                    - generic [ref=e82]:
+                      - checkbox [ref=e83]
+                      - text: choice 6 1
+                  - listitem [ref=e84]:
+                    - generic [ref=e85]: −
+                    - generic [ref=e86]:
+                      - checkbox [ref=e87]
+                      - text: choice 6 2
+                    - list [ref=e88]:
+                      - listitem [ref=e89]:
+                        - generic [ref=e90]:
+                          - checkbox [ref=e91]
+                          - text: choice 6 2 1
+                      - listitem [ref=e92]:
+                        - generic [ref=e93]:
+                          - checkbox [ref=e94]
+                          - text: choice 6 2 2
+                      - listitem [ref=e95]:
+                        - generic [ref=e96]:
+                          - checkbox [ref=e97]
+                          - text: choice 6 2 3
+              - listitem [ref=e98] [cursor=pointer]:
+                - generic [ref=e99]:
+                  - checkbox [ref=e100]
+                  - text: choice 7
+      - generic [ref=e101]:
+        - heading "Multi Selection With Cascade Option Select" [level=3] [ref=e102]
+        - generic [ref=e104]:
+          - textbox "Select" [ref=e105]
+          - button "▼" [ref=e106] [cursor=pointer]
+      - generic [ref=e107]:
+        - heading "Single Selection" [level=3] [ref=e108]
+        - generic [ref=e110]:
+          - textbox "Type to filter" [ref=e111]
+          - button "▼" [ref=e112] [cursor=pointer]
+```

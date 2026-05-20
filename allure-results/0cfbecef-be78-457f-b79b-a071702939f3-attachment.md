@@ -1,0 +1,84 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.tutorialspoint.com
+      - img [ref=e6]
+    - heading "Selenium - Automation Practice Form" [level=1] [ref=e25]
+    - link "Selenium Tutorial" [ref=e27] [cursor=pointer]:
+      - /url: /selenium/index.htm
+      - text: Selenium Tutorial
+  - main [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e32]:
+        - heading "Elements" [level=2] [ref=e34]:
+          - button "Elements" [ref=e35] [cursor=pointer]: Elements
+        - heading "Forms" [level=2] [ref=e37]:
+          - button "Forms" [ref=e38] [cursor=pointer]: Forms
+        - generic [ref=e39]:
+          - heading "Alerts, Frames & Windows" [level=2] [ref=e40]:
+            - button "Alerts, Frames & Windows" [ref=e41] [cursor=pointer]: Alerts, Frames & Windows
+          - generic "Alerts, Frames & Windows" [ref=e42]:
+            - list [ref=e44]:
+              - listitem [ref=e45]:
+                - link "Browser Windows" [ref=e46] [cursor=pointer]:
+                  - /url: browser-windows.php
+                  - text: Browser Windows
+              - listitem [ref=e47]:
+                - link "Alerts" [ref=e48] [cursor=pointer]:
+                  - /url: alerts.php
+                  - text: Alerts
+              - listitem [ref=e49]:
+                - link "Frames" [ref=e50] [cursor=pointer]:
+                  - /url: frames.php
+                  - text: Frames
+              - listitem [ref=e51]:
+                - link "Nested Frames" [ref=e52] [cursor=pointer]:
+                  - /url: nestedframes.php
+                  - text: Nested Frames
+              - listitem [ref=e53]:
+                - link "Modal Dialogs" [ref=e54] [cursor=pointer]:
+                  - /url: modal-dialogs.php
+                  - text: Modal Dialogs
+        - heading "Widgets" [level=2] [ref=e56]:
+          - button "Widgets" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - text: Widgets
+        - heading "Interaction" [level=2] [ref=e61]:
+          - button "Interaction" [ref=e62] [cursor=pointer]: Interaction
+      - generic [ref=e63]:
+        - heading "Frames" [level=1] [ref=e64]
+        - paragraph [ref=e65]: Sample Iframe page There are 2 Iframes in this page. Use browser inspecter or firebug to check out the HTML source. In total you can switch between the parent frame, which is this window, and the two frames below
+        - heading "Iframe 1" [level=2] [ref=e66]
+        - iframe [ref=e67]:
+          - generic [active] [ref=f1e1]:
+            - banner [ref=f1e3]:
+              - link [ref=f1e5] [cursor=pointer]:
+                - /url: https://www.tutorialspoint.com
+                - img [ref=f1e6]
+              - heading "Selenium - Automation Practice Form" [level=1] [ref=f1e25]
+              - link "Selenium Tutorial" [ref=f1e27] [cursor=pointer]:
+                - /url: /selenium/index.htm
+                - text: Selenium Tutorial
+            - main [ref=f1e28]:
+              - generic [ref=f1e30]:
+                - heading "New Tab" [level=1] [ref=f1e31]
+                - text: Sample New Tab
+        - heading "Iframe 2" [level=2] [ref=e68]
+        - iframe [ref=e69]:
+          - generic [active] [ref=f2e1]:
+            - banner [ref=f2e3]:
+              - link [ref=f2e5] [cursor=pointer]:
+                - /url: https://www.tutorialspoint.com
+                - img [ref=f2e6]
+              - heading "Selenium - Automation Practice Form" [level=1] [ref=f2e25]
+              - link "Selenium Tutorial" [ref=f2e27] [cursor=pointer]:
+                - /url: /selenium/index.htm
+                - text: Selenium Tutorial
+            - main [ref=f2e28]:
+              - generic [ref=f2e30]:
+                - heading "New Tab" [level=1] [ref=f2e31]
+                - text: Sample New Tab
+```

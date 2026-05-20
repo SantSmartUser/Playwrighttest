@@ -1,0 +1,157 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - link "Diffchecker logo Diffchecker" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "Diffchecker logo" [ref=e6]
+        - generic [ref=e7]: Diffchecker
+      - generic [ref=e8]:
+        - list [ref=e9]:
+          - listitem [ref=e10]:
+            - button "Text" [ref=e11] [cursor=pointer]:
+              - generic [ref=e12]: Text
+              - img [ref=e13]
+        - list [ref=e15]
+      - button [ref=e17] [cursor=pointer]:
+        - img [ref=e18]
+      - button "Open dropdown" [ref=e23] [cursor=pointer]:
+        - img [ref=e24]
+    - generic [ref=e32]:
+      - 'link "Diffchecker Desktop icon Diffchecker Desktop The most secure way to run Diffchecker. Get the Diffchecker Desktop app: your diffs never leave your computer! Get Desktop" [ref=e36] [cursor=pointer]':
+        - /url: https://www.diffchecker.com/desktop
+        - generic [ref=e38]:
+          - img "Diffchecker Desktop icon" [ref=e39]
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42]: Diffchecker Desktop
+              - generic [ref=e43]: "The most secure way to run Diffchecker. Get the Diffchecker Desktop app: your diffs never leave your computer!"
+            - generic [ref=e44]: Get Desktop
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - generic [ref=e51]: Original text
+              - generic "Original text upload" [ref=e53]:
+                - button "Original text upload"
+                - generic [ref=e54] [cursor=pointer]:
+                  - img [ref=e55]
+                  - generic [ref=e58]: Open file
+            - generic [ref=e61]:
+              - generic [ref=e64]: "1"
+              - textbox "Original text input" [ref=e65]
+          - generic [ref=e67]:
+            - generic [ref=e68]:
+              - generic [ref=e69]: Changed text
+              - generic "Changed text upload" [ref=e71]:
+                - button "Changed text upload"
+                - generic [ref=e72] [cursor=pointer]:
+                  - img [ref=e73]
+                  - generic [ref=e76]: Open file
+            - generic [ref=e79]:
+              - generic [ref=e82]: "1"
+              - textbox "Changed text input" [ref=e83]
+        - button "Find difference" [ref=e85] [cursor=pointer]:
+          - generic [ref=e86]: Find difference
+    - contentinfo [ref=e87]:
+      - generic [ref=e88]:
+        - list [ref=e89]:
+          - listitem [ref=e90]: © 2026 Checker Software Inc. |
+          - listitem [ref=e91]:
+            - link "Contact" [ref=e92] [cursor=pointer]:
+              - /url: /contact/
+            - text: "|"
+          - listitem [ref=e93]:
+            - link "CLI" [ref=e94] [cursor=pointer]:
+              - /url: /cli/
+            - text: "|"
+          - listitem [ref=e95]:
+            - link "Terms" [ref=e96] [cursor=pointer]:
+              - /url: /terms/
+            - text: "|"
+          - listitem [ref=e97]:
+            - link "Privacy Policy" [ref=e98] [cursor=pointer]:
+              - /url: /privacy-policy/
+            - text: "|"
+          - listitem [ref=e99]:
+            - link "API" [ref=e100] [cursor=pointer]:
+              - /url: /docs/getting-started/
+            - text: "|"
+          - listitem [ref=e101]:
+            - link "iManage" [ref=e102] [cursor=pointer]:
+              - /url: /integrations/
+            - text: "|"
+          - listitem [ref=e103]:
+            - link "Compare Text" [ref=e104] [cursor=pointer]:
+              - /url: https://www.comparetext.net/
+        - list [ref=e105]:
+          - listitem [ref=e106]:
+            - link "English" [ref=e107] [cursor=pointer]:
+              - /url: /
+            - text: "|"
+          - listitem [ref=e108]:
+            - link "Deutsch" [ref=e109] [cursor=pointer]:
+              - /url: /de/
+            - text: "|"
+          - listitem [ref=e110]:
+            - link "Español" [ref=e111] [cursor=pointer]:
+              - /url: /es/
+            - text: "|"
+          - listitem [ref=e112]:
+            - link "Français" [ref=e113] [cursor=pointer]:
+              - /url: /fr/
+            - text: "|"
+          - listitem [ref=e114]:
+            - link "हिन्दी" [ref=e115] [cursor=pointer]:
+              - /url: /hi/
+            - text: "|"
+          - listitem [ref=e116]:
+            - link "Italiano" [ref=e117] [cursor=pointer]:
+              - /url: /it/
+            - text: "|"
+          - listitem [ref=e118]:
+            - link "日本語" [ref=e119] [cursor=pointer]:
+              - /url: /jp/
+            - text: "|"
+          - listitem [ref=e120]:
+            - link "Português" [ref=e121] [cursor=pointer]:
+              - /url: /pt/
+            - text: "|"
+          - listitem [ref=e122]:
+            - link "简体中文" [ref=e123] [cursor=pointer]:
+              - /url: /zh-Hans/
+            - text: "|"
+          - listitem [ref=e124]:
+            - link "繁體中文" [ref=e125] [cursor=pointer]:
+              - /url: /zh-Hant/
+            - text: "|"
+          - listitem [ref=e126]:
+            - link "한국어" [ref=e127] [cursor=pointer]:
+              - /url: /ko/
+  - alert [ref=e128]
+  - dialog "Diffchecker Desktop Promotion" [active] [ref=e130]:
+    - generic [ref=e131]:
+      - generic [ref=e133]:
+        - banner [ref=e134]:
+          - paragraph [ref=e135]: Check out
+          - generic [ref=e136]:
+            - img "Diffchecker logo" [ref=e137]
+            - generic [ref=e138]: Diffchecker Desktop
+          - paragraph [ref=e139]: Get the Diffchecker experience on your desktop. No ads, offline diffs and even more advanced features!
+        - img "Diffchecker interface screenshot" [ref=e145]
+        - generic [ref=e146]:
+          - link "Learn more about Diffchecker Desktop" [ref=e148] [cursor=pointer]:
+            - /url: /desktop/
+            - generic [ref=e149]: Learn more
+          - generic [ref=e150]:
+            - link "Download Desktop App" [ref=e151] [cursor=pointer]:
+              - /url: /download-trial/
+              - generic [ref=e152]: Download Desktop App
+            - text: 14 day trial, no credit card required
+        - link "Use web version instead" [ref=e154] [cursor=pointer]:
+          - /url: "#"
+      - button "Close modal" [ref=e155] [cursor=pointer]:
+        - img [ref=e156]
+```

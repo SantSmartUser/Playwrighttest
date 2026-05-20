@@ -1,0 +1,3 @@
+Number of coulmns :  6
+Number of Rows : 3
+Number pages of the table :  6
